@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dc6d2392-6e83-43c2-98d1-e3aadfde0c02" name="Changes" comment="feat: lista encadeada simples em Java com as operações básicas: inserção no final, remoção e exibição dos elementos">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/aula07/Lista.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/aula07/Lista.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeStyleSettingsInfer">
+    <option name="done" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;giovanebarcelos&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/giovanebarcelos/ed4n&quot;,
+    &quot;accountId&quot;: &quot;ce3854cc-3434-4759-bcc6-6d4862ce3303&quot;
+  }
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2tHPfjuGYMPVrbNi0OgDf60XUID" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AVLTreeApp.executor": "Run",
+    "Application.ArvoreBinariaApp.executor": "Run",
+    "Application.InverterFila.executor": "Run",
+    "Application.ListaApp.executor": "Run",
+    "Application.ListaEncadeadaApp.executor": "Run",
+    "JUnit.ArvoreBinariaTest.executor": "Run",
+    "JUnit.FilaInteirosTest.executor": "Run",
+    "JUnit.ListaDuplaTest.executor": "Run",
+    "JUnit.ListaSimplesTest.executor": "Run",
+    "JUnit.PilhaStringTest.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/giovane.barcelos/IdeaProjects/PSC",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.19655173",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.importing"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="aula07" />
+      <recent name="aula04" />
+      <recent name="aula03" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\giovane.barcelos\IdeaProjects\ed4n\" />
+      <recent name="C:\Users\giovane.barcelos\IdeaProjects\ed4n\src\aula04" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\giovane.barcelos\IdeaProjects\ed4n\src\test\java" />
+      <recent name="C:\Users\giovane.barcelos\IdeaProjects\ed4n\src\main\java" />
+      <recent name="C:\Users\giovane.barcelos\IdeaProjects\ed4n\src\main" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="simulado01" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="simulado01" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.ArvoreBinariaTest">
+    <configuration name="ListaApp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="aula07.ListaApp" />
+      <module name="SimuladoA1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="aula07.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ArvoreBinariaTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SimuladoA1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="simulado01.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="simulado01" />
+      <option name="MAIN_CLASS_NAME" value="simulado01.ArvoreBinariaTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FilaInteirosTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SimuladoA1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="simulado01.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="simulado01" />
+      <option name="MAIN_CLASS_NAME" value="simulado01.FilaInteirosTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ListaDuplaTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SimuladoA1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="simulado01.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="simulado01" />
+      <option name="MAIN_CLASS_NAME" value="simulado01.ListaDuplaTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ListaSimplesTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SimuladoA1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="simulado01.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="simulado01" />
+      <option name="MAIN_CLASS_NAME" value="simulado01.ListaSimplesTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ArvoreBinariaTest" />
+        <item itemvalue="Application.ListaApp" />
+        <item itemvalue="JUnit.ListaDuplaTest" />
+        <item itemvalue="JUnit.ListaSimplesTest" />
+        <item itemvalue="JUnit.FilaInteirosTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dc6d2392-6e83-43c2-98d1-e3aadfde0c02" name="Changes" comment="" />
+      <created>1740006143188</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1740006143188</updated>
+    </task>
+    <task id="LOCAL-00001" summary="feat: revisão de array e arraylist">
+      <created>1740614303920</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1740614303920</updated>
+    </task>
+    <task id="LOCAL-00002" summary="feat: lista encadeada">
+      <option name="closed" value="true" />
+      <created>1741822463120</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1741822463120</updated>
+    </task>
+    <task id="LOCAL-00003" summary="feat: inclusão e impressão de um árvore AVL">
+      <option name="closed" value="true" />
+      <created>1743640132386</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1743640132386</updated>
+    </task>
+    <task id="LOCAL-00004" summary="feat: pilha string">
+      <option name="closed" value="true" />
+      <created>1745448296318</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1745448296318</updated>
+    </task>
+    <task id="LOCAL-00005" summary="feat: árvore AVL">
+      <option name="closed" value="true" />
+      <created>1745448320120</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1745448320120</updated>
+    </task>
+    <task id="LOCAL-00006" summary="chore: configuração para teste unitário com junit e maven">
+      <option name="closed" value="true" />
+      <created>1745449530970</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1745449530970</updated>
+    </task>
+    <task id="LOCAL-00007" summary="feat: fila de inteiros">
+      <option name="closed" value="true" />
+      <created>1745450282289</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1745450282289</updated>
+    </task>
+    <task id="LOCAL-00008" summary="feat: lista simples">
+      <option name="closed" value="true" />
+      <created>1745452925424</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1745452925424</updated>
+    </task>
+    <task id="LOCAL-00009" summary="feat: lita duplamente encadeada">
+      <option name="closed" value="true" />
+      <created>1745453714089</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1745453714089</updated>
+    </task>
+    <task id="LOCAL-00010" summary="feat: árvore binária">
+      <option name="closed" value="true" />
+      <created>1745454546775</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1745454546775</updated>
+    </task>
+    <task id="LOCAL-00011" summary="feat: lista encadeada simples em Java com as operações básicas: inserção no final, remoção e exibição dos elementos">
+      <option name="closed" value="true" />
+      <created>1746056628548</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1746056628548</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: revisão de array e arraylist" />
+    <MESSAGE value="feat: lista encadeada" />
+    <MESSAGE value="feat: inclusão e impressão de um árvore AVL" />
+    <MESSAGE value="feat: pilha string" />
+    <MESSAGE value="feat: árvore AVL" />
+    <MESSAGE value="chore: configuração para teste unitário com junit e maven" />
+    <MESSAGE value="feat: fila de inteiros" />
+    <MESSAGE value="feat: lista simples" />
+    <MESSAGE value="feat: lita duplamente encadeada" />
+    <MESSAGE value="feat: árvore binária" />
+    <MESSAGE value="feat: lista encadeada simples em Java com as operações básicas: inserção no final, remoção e exibição dos elementos" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: lista encadeada simples em Java com as operações básicas: inserção no final, remoção e exibição dos elementos" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-field">
+          <url>file://$PROJECT_DIR$/src/main/java/aula07/No.java</url>
+          <line>3</line>
+          <properties field="proximo" class="aula07.No" />
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
